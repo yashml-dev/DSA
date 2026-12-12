@@ -137,6 +137,7 @@
 | ------- | ------- |
 | [0182-duplicate-emails](https://github.com/yashml-dev/DSA/tree/master/0182-duplicate-emails) |
 | [0197-rising-temperature](https://github.com/yashml-dev/DSA/tree/master/0197-rising-temperature) |
+| [0570-managers-with-at-least-5-direct-reports](https://github.com/yashml-dev/DSA/tree/main/0570-managers-with-at-least-5-direct-reports/) | Medium |
 | [0577-employee-bonus](https://github.com/yashml-dev/DSA/tree/main/0577-employee-bonus/) | Easy |
 | [0584-find-customer-referee](https://github.com/yashml-dev/DSA/tree/master/0584-find-customer-referee) |
 | [0608-tree-node](https://github.com/yashml-dev/DSA/tree/master/0608-tree-node) |
