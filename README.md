@@ -143,6 +143,7 @@
 | [0608-tree-node](https://github.com/yashml-dev/DSA/tree/master/0608-tree-node) |
 | [0620-not-boring-movies](https://github.com/yashml-dev/DSA/tree/main/0620-not-boring-movies/) | Easy |
 | [1068-product-sales-analysis-i](https://github.com/yashml-dev/DSA/tree/master/1068-product-sales-analysis-i) |
+| [1251-average-selling-price](https://github.com/yashml-dev/DSA/tree/main/1251-average-selling-price/) | Easy |
 | [1280-students-and-examinations](https://github.com/yashml-dev/DSA/tree/main/1280-students-and-examinations/) | Easy |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/yashml-dev/DSA/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/yashml-dev/DSA/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
