@@ -142,6 +142,7 @@
 | [0584-find-customer-referee](https://github.com/yashml-dev/DSA/tree/master/0584-find-customer-referee) |
 | [0596-classes-with-at-least-5-students](https://github.com/yashml-dev/DSA/tree/main/0596-classes-with-at-least-5-students/) | Easy |
 | [0608-tree-node](https://github.com/yashml-dev/DSA/tree/master/0608-tree-node) |
+| [0619-biggest-single-number](https://github.com/yashml-dev/DSA/tree/main/0619-biggest-single-number/) | Easy |
 | [0620-not-boring-movies](https://github.com/yashml-dev/DSA/tree/main/0620-not-boring-movies/) | Easy |
 | [1068-product-sales-analysis-i](https://github.com/yashml-dev/DSA/tree/master/1068-product-sales-analysis-i) |
 | [1070-product-sales-analysis-iii](https://github.com/yashml-dev/DSA/tree/main/1070-product-sales-analysis-iii/) | Medium |
