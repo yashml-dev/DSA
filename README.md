@@ -143,6 +143,7 @@
 | [0608-tree-node](https://github.com/yashml-dev/DSA/tree/master/0608-tree-node) |
 | [0620-not-boring-movies](https://github.com/yashml-dev/DSA/tree/main/0620-not-boring-movies/) | Easy |
 | [1068-product-sales-analysis-i](https://github.com/yashml-dev/DSA/tree/master/1068-product-sales-analysis-i) |
+| [1070-product-sales-analysis-iii](https://github.com/yashml-dev/DSA/tree/main/1070-product-sales-analysis-iii/) | Medium |
 | [1075-project-employees-i](https://github.com/yashml-dev/DSA/tree/main/1075-project-employees-i/) | Easy |
 | [1174-immediate-food-delivery-ii](https://github.com/yashml-dev/DSA/tree/main/1174-immediate-food-delivery-ii/) | Medium |
 | [1193-monthly-transactions-i](https://github.com/yashml-dev/DSA/tree/main/1193-monthly-transactions-i/) | Medium |
