@@ -135,6 +135,7 @@
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0180-consecutive-numbers](https://github.com/yashml-dev/DSA/tree/main/0180-consecutive-numbers/) | Medium |
 | [0182-duplicate-emails](https://github.com/yashml-dev/DSA/tree/master/0182-duplicate-emails) |
 | [0197-rising-temperature](https://github.com/yashml-dev/DSA/tree/master/0197-rising-temperature) |
 | [0550-game-play-analysis-iv](https://github.com/yashml-dev/DSA/tree/main/0550-game-play-analysis-iv/) | Medium |
